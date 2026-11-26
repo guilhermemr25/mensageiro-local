@@ -40,7 +40,7 @@ export function criarMensagem(usuario, texto) {
         return nova;
     });
     fila = tarefa.catch(() => {}); // mantém a fila utilizável após uma falha
-    return tarefa;
+    return tarefa; // Guilherme
 }
 
 // [MVC] Busca um registro pelo ID usando o mesmo find da versão original.

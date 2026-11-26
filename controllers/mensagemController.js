@@ -43,7 +43,7 @@ export const consultarMensagem = async (req, res) => {
   } catch (erro) {
     console.error(erro);
     res.status(500).json({ erro: "Falha ao consultar mensagem." });
-  }
+  } // Guilherme
 };
 
 // Contagem (Sprint 04).

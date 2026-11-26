@@ -24,7 +24,7 @@ async function carregarMensagens() {
             itemVazio.style.textAlign = 'center';
             itemVazio.style.color = '#888';
             lista.append(itemVazio);
-            return;
+            return; // Guilherme
         }
 
         for (const mensagem of mensagens) {
@@ -72,7 +72,7 @@ form.addEventListener('submit', async (evento) => {
     } catch (erro) {
         aviso.textContent = erro.message;
     }
-});
+}); 
 
 carregarMensagens();
 

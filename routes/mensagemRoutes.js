@@ -1,5 +1,5 @@
 // [MVC] Routes: associa método e URL à função do Controller.
-import { Router } from 'express';
+import { Router } from 'express'; // Guilherme
 import {
     enviarMensagem,
     listarMensagens,

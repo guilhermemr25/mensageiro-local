@@ -15,7 +15,7 @@ app.use(rotasEnvio);
 app.use(express.static('views'));
 
 // [SPRINT 01 e 04] Rotas originais, agora delegadas aos Controllers.
-app.use(sistemaRoutes);
+app.use(sistemaRoutes); // Guilherme
 app.use(rotasConsulta);
 
 // [SPRINT 01] Mantém a porta e o acesso pela rede local.

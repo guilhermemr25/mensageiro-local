@@ -9,7 +9,7 @@ export async function lerMensagens() {
     const conteudo = await readFile(arquivo, "utf8");
     const dados = JSON.parse(conteudo);
     if (!Array.isArray(dados)) throw new Error("O JSON precisa conter um array.");
-    return dados;
+    return dados; // Guilherme
   } catch (erro) {
     if (erro.code === "ENOENT") return [];
     throw erro; // outros erros não podem ser silenciados
